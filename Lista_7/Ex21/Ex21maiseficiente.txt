@@ -1,0 +1,47 @@
+//Rafael Augusto Sabino da Silva
+import java.util.Scanner;
+public class Ex21{
+	public static void main(String[] args){
+		Scanner ler = new Scanner(System.in);
+		System.out.print("Digite uma palavra: ");
+		String palav = ler.nextLine();
+		String acumul = "";
+		boolean quebr = false;
+		boolean quebr2 = false;
+		boolean quebr3 = false;
+		int i = 0;
+		do{
+			for(int j=65;j<=122;j++){
+				if(palav.charAt(i) == (char)j){
+					quebr = true;
+				}
+				else
+				if(palav.charAt(i) == ' '){
+					quebr2 = true;
+				}
+				switch((quebr == true) ? 0 :
+				(quebr2 == true && quebr3 == true) ? 1 : 2) {
+					case 0:
+						acumul += palav.charAt(i);
+						quebr3 = true;
+						break;
+					case 1:
+						if(i != (palav.length()-1)){
+							acumul += "\n";
+						}
+						quebr3 = false;
+						break;
+					default:
+						break;
+				}
+				if(quebr == true || quebr2 == true){
+					break;
+				}
+			}
+			quebr = false;
+			quebr2 = false;
+			i++;
+		}while(i<palav.length());
+		System.out.print(acumul);
+	}
+}

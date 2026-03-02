@@ -1,0 +1,7 @@
+15 - Alternativa a. -version
+16 - Alternativa e. public static void main(String[] args)
+17 - Alternativa b. System.out.print("Fatec ");
+18 - Alternativa a. \n
+19 - Alternativa c. //, /* e */
+20 - Alternativa c. Fatec e Livros
+Rafael Augusto Sabino da Silva
